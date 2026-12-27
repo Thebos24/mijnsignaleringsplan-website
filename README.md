@@ -8,6 +8,11 @@ Bekijken en teksten aanpassen op de eigen computer: `python3 tools/website/edit.
 dezelfde browser. Alleen de gewijzigde tekst verandert in de bestanden; de balk
 en de bewerkstand komen nooit in de bestanden of op de live site. Niet aan te passen: menu, onderkant, kleurnamen en afbeeldingen.
 
+## Online zetten
+
+Draai eerst `python3 tools/website/stamp-css.py`: dat zet een versienummer achter `style.css`. Zonder dat nummer gebruikt een browser tot tien minuten de
+oude opmaak bij de nieuwe pagina. Kopieer daarna deze map naar de website-repo (D-087).
+
 ## Afbeeldingen vervangen
 
 `assets/deel-afbeelding.jpg` (1200 x 630) verschijnt als iemand de link deelt.
