@@ -3,25 +3,31 @@
 Gewone HTML en CSS, zonder bouwstap. Geen cookies, geen tracking en geen bestanden van andere sites. Het lettertype Atkinson
 Hyperlegible staat in `assets/fonts/` (licentie: `OFL.txt`).
 
-Bekijken op de eigen computer: `python3 -m http.server 4173`, open daarna `http://localhost:4173`.
+Bekijken en teksten aanpassen op de eigen computer: `python3 tools/website/edit.py` vanuit de hoofdmap, open daarna
+`http://localhost:4173`. Klik op een tekst, pas hem aan en kies Opslaan (of Cmd + S). Wat nog niet is opgeslagen, blijft bewaard in
+dezelfde browser. Alleen de gewijzigde tekst verandert in de bestanden; de balk
+en de bewerkstand komen nooit in de bestanden of op de live site. Niet aan te passen: menu, onderkant, kleurnamen en afbeeldingen.
 
 ## Afbeeldingen vervangen
 
-`app-plan.jpg` en `stap-1.jpg` t/m `stap-3.jpg` zijn echte schermafbeeldingen van de app. `over-ons.jpg` en `plan-foto.jpg` zijn nog grijze vlakken met een korte tekst. Zet een nieuw bestand met **dezelfde naam** op dezelfde plek;
-aan de pagina's hoeft dan niets te veranderen. Pas daarna in `index.html` de alt-tekst aan, voor mensen die een schermlezer gebruiken.
+`assets/deel-afbeelding.jpg` (1200 x 630) verschijnt als iemand de link deelt.
 
-| Bestand | Maat (pixels) | Wat erop staat | Alt-tekst bij de echte afbeelding |
-| --- | --- | --- | --- |
-| `over-ons.jpg` | 1200 x 900 | Een bureau met de app op een telefoon, zonder mensen | Een bureau met een telefoon waarop de app openstaat. |
-| `plan-foto.jpg` | 1200 x 1600 | Foto van een uitgeprint, verzonnen plan: hetzelfde plan van Sam als in `app-plan.jpg` | Foto van een uitgeprint voorbeeldplan met signalen per kleur. |
-| `app-plan.jpg` | 804 x 1748 | De app met hetzelfde verzonnen plan | Hetzelfde voorbeeldplan in de app: signalen onder Rood, Oranje en Groen. |
-| `stap-1.jpg` | 804 x 1748 | Het plan invullen | Het invulscherm van de app met de kleuren van het plan. |
-| `stap-2.jpg` | 804 x 1748 | Signalen aantikken | Het scherm "Wat merk je?" met één aangetikt signaal. |
-| `stap-3.jpg` | 804 x 1748 | Het resultaat | Het scherm "Je zit in Oranje" met wat er is afgesproken. |
+Alle afbeeldingen in `assets/photos/` zijn echte schermafbeeldingen van de app met een verzonnen plan. Zet een nieuw bestand met **dezelfde naam**
+op dezelfde plek; aan de pagina's hoeft dan niets te veranderen. De alt-teksten staan in `index.html`.
+
+| Bestand (804 x 1748) | Wat erop staat | Waar op de pagina |
+| --- | --- | --- |
+| `stap-1.jpg` | Het plan invullen | Hoe het werkt |
+| `stap-2.jpg` | Signalen aantikken | Bovenaan en Hoe het werkt |
+| `stap-3.jpg` | Resultaat Oranje | Bovenaan, Hoe het werkt en een uitsnede bij Plan Eenvoudig |
+| `regulier.jpg` | Resultaat Geel | Uitsnede bij Plan Regulier |
+
+Verandert de indeling van een scherm, pas dan de uitsnede aan in `style.css` (`.crop-simple`, `.crop-regular`). De tekeningen in `assets/pictos/`
+komen uit de app (Asset Catalog, 180 px).
 
 Een schermafbeelding van een iPhone omzetten op de Mac:
 
-    sips -s format jpeg -s formatOptions 85 -z 1748 804 scherm.png --out assets/photos/app-plan.jpg
+    sips -s format jpeg -s formatOptions 85 -z 1748 804 scherm.png --out assets/photos/stap-2.jpg
 
 Controleer elke foto voordat hij online gaat:
 
