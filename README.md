@@ -11,7 +11,10 @@ en de bewerkstand komen nooit in de bestanden of op de live site. Niet aan te pa
 ## Online zetten
 
 Draai eerst `python3 tools/website/stamp-css.py`: dat zet een versienummer achter `style.css`. Zonder dat nummer gebruikt een browser tot tien minuten de
-oude opmaak bij de nieuwe pagina. Kopieer daarna deze map naar de website-repo (D-087).
+oude opmaak bij de nieuwe pagina. Kopieer daarna deze map naar de website-repo (D-087), **ook de verborgen map `.well-known`**.
+
+`code.html` en `.well-known/` horen bij de QR-code (D-135, R-050): hernoem, verplaats of stuur ze niet door. Kijk na het online zetten of deze adressen werken:
+`/code`, `/.well-known/apple-app-site-association` en `/.well-known/assetlinks.json`.
 
 ## Afbeeldingen vervangen
 

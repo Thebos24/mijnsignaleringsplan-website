@@ -12,6 +12,7 @@
   --green:#34c759; --yellow:#fc0; --orange:#ff9500; --red:#ff3b30;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{font-size:112.5%;-webkit-text-size-adjust:100%;scroll-padding-top:6rem}
 body{margin:0;background:var(--base);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;line-height:1.55}
 /* Stays in place while the page scrolls, so the glass passes over it */
@@ -140,6 +141,13 @@ p{margin:0 0 1rem;max-width:36rem}
 .legal h2{font-size:1.25rem;margin:2.2rem 0 .5rem}
 .legal ul{max-width:36rem;padding-left:1.2rem}
 .legal li{margin-bottom:.4rem}
+
+/* The page behind the QR code (code.html) */
+.legal ol{max-width:36rem;padding-left:1.2rem}
+.code-box{padding:1.25rem;border:1px solid var(--line);border-radius:var(--inner);background:#fff;text-align:center}
+.code-box p{margin:0 auto}
+.code-box .button{border:0;font:inherit;font-weight:700;cursor:pointer;margin:.8rem 0 .4rem}
+#code{font-size:clamp(1.05rem,4.9vw,1.7rem);font-weight:700;overflow-wrap:anywhere}
 
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 /* Same as in the app: solid panels for people who need more contrast (R-031) */

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>De code voor de app | Mijn Signaleringsplan</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.mijnsignaleringsplan.nl/code">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1ed6461b">
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<header class="site-header">
+  <div class="bar glass">
+    <a class="site-name" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="">Mijn Signaleringsplan</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="index.html#hoe">Hoe het werkt</a>
+      <a href="index.html#app">In de app</a>
+      <a href="index.html#prijs">Prijs</a>
+      <a href="index.html#vragen">Vragen</a>
+    </nav>
+  </div>
+</header>
+
+<!-- The page behind the QR code (T-14.3). With the app on the phone, the phone opens the app instead of this page. The code is
+     behind the # of the address, which a browser never sends: it stays on the phone. -->
+<main class="legal glass" id="inhoud">
+<h1>De code voor de app</h1>
+<div id="code-box" class="code-box" hidden>
+  <p id="code"></p>
+  <button id="copy" class="button" type="button">Kopieer de code</button>
+  <p id="copied" role="status"></p>
+</div>
+
+<h2>Staat de app nog niet op deze telefoon?</h2>
+<ol>
+  <li>Download de app: <a id="ios" href="https://apps.apple.com/nl/app/mijn-signaleringsplan/id6850896662">App Store (iPhone)</a><span id="or"> of </span><a id="android" href="https://play.google.com/store/apps/details?id=nl.mijnsignaleringsplan.app">Google Play (Android)</a>.</li>
+  <li>Scan de QR-code daarna opnieuw. De app opent en de code is al ingevuld.</li>
+</ol>
+
+<h2>Staat de app er al op?</h2>
+<p>Dan is het een oudere versie. Werk de app bij, of vul de code zelf in de app in.</p>
+</main>
+<script>
+  // Same shape as the app reads (LicenceLink.swift, LicenceLink.kt, shared/licence-code/). Only text, never HTML.
+  function showCode() {
+    const text = location.hash.slice(1).toUpperCase().replace(/[^A-Z0-9]/g, "");
+    const valid = text.length >= 14 && text.length <= 17;
+    const code = `${text.slice(0, -12)}-${text.slice(-12, -6)}-${text.slice(-6)}`;
+    document.getElementById("code-box").hidden = !valid;
+    document.getElementById("code").textContent = valid ? code : "";
+    document.getElementById("copied").textContent = "";
+  }
+  showCode();
+  addEventListener("hashchange", showCode);
+  document.getElementById("copy").addEventListener("click", async () => {
+    const done = await navigator.clipboard.writeText(document.getElementById("code").textContent).then(() => true, () => false);
+    document.getElementById("copied").textContent = done ? "Gekopieerd. Plak de code in de app." : "Kopiëren lukt niet. Typ de code over in de app.";
+  });
+  // Only the shop of this phone; on a computer both stay.
+  const other = /Android/i.test(navigator.userAgent) ? "ios" : /iPhone/i.test(navigator.userAgent) ? "android" : null;
+  if (other) for (const id of [other, "or"]) document.getElementById(id).hidden = true;
+</script>
+
+<footer class="site-footer page">
+  <nav aria-label="Ondermenu">
+    <a href="privacy.html">Privacyverklaring</a>
+    <a href="voorwaarden.html">Voorwaarden</a>
+    <a href="mailto:info@mijnsignaleringsplan.nl">info@mijnsignaleringsplan.nl</a>
+  </nav>
+  <p>© 2026 Sander Bos Holding B.V., handelsnaam SBH Enterprises · Tuin der Nederlanden 35, 1502 NZ Zaandam · KvK 78294665 · btw-id NL861335193B01</p>
+</footer>
+</body>
+</html>

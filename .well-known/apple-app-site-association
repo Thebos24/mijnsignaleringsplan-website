@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "FB8FFAXWV9.nl.mijnsignaleringsplan.app"
+        ],
+        "components": [
+          {
+            "/": "/code",
+            "comment": "The QR code with a licence code (T-14.3)"
+          },
+          {
+            "/": "/code/"
+          }
+        ]
+      }
+    ]
+  }
+}
