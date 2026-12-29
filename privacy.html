@@ -26,10 +26,10 @@
 
 <main class="legal glass" id="inhoud">
 <h1>Privacyverklaring</h1>
-<p>Laatst bijgewerkt: 27 december 2026.</p>
+<p>Laatst bijgewerkt: 29 december 2026.</p>
 
 <h2>Kort gezegd</h2>
-<p>Het plan van de cliënt staat alleen op zijn eigen telefoon. Wij krijgen het nooit te zien. De app neemt maar één keer contact op met een server: bij het invullen van een licentiecode. Daarbij gaat er niets over de cliënt of het plan mee.</p>
+<p>Het plan van de cliënt staat alleen op zijn eigen telefoon. Wij krijgen het nooit te zien. De app neemt alleen contact op met een server voor de licentiecode: bij het invullen, en als de code bijna is afgelopen of verlopen is. Daarbij gaat er niets over de cliënt of het plan mee.</p>
 
 <h2>Wat de app bewaart op de telefoon</h2>
 <p>De app bewaart op de telefoon het plan: de naam, de signalen, de acties, eventuele foto's (verkleind en als tekening) en bij een regulier plan de contactpersonen. Dit blijft op de telefoon. Wie de app verwijdert, verwijdert ook het plan. De app gebruikt de camera of de fotobibliotheek alleen als de cliënt of begeleider daar zelf voor kiest. De app leest het adresboek niet. Het originele plaatje wordt niet bewaard.</p>
@@ -43,15 +43,16 @@
 </ul>
 
 <h2>Licentiecode en activeren</h2>
-<p>De app werkt na het invullen van een licentiecode. Of de code klopt en of hij nog geldig is, controleert de app op de telefoon zelf.</p>
-<p>Elke code werkt op een vast aantal telefoons. Daarom stuurt de app bij het activeren, één keer, twee dingen naar onze activatieserver:</p>
+<p>De app werkt na het invullen van een licentiecode. Of de code klopt, controleert de app op de telefoon zelf. Tot wanneer de code geldig is, hoort de app van onze activatieserver.</p>
+<p>Elke code werkt op een vast aantal telefoons. Daarom stuurt de app bij het activeren twee dingen naar onze activatieserver:</p>
 <ul>
 <li>de licentiecode;</li>
 <li>een nummer van deze installatie van de app. Het zegt niets over de cliënt: het is geen telefoonnummer, naam of reclame-id.</li>
 </ul>
 <p>Op de iPhone is dat nummer willekeurig door de app bedacht. Op Android maakt de app het nummer van het app-nummer dat Android zelf aan deze telefoon en deze app geeft (ANDROID_ID). De app stuurt dat nummer niet zelf, maar een nummer dat daarvan is afgeleid. Dat nummer is voor onze app anders dan voor andere apps, dus het kan niet gebruikt worden om iemand over apps heen te volgen.</p>
-<p>De server onthoudt de code, dat nummer en de datum van de activatie, en per code op hoeveel telefoons hij mag werken. Meer niet. Er staan geen namen, geen plangegevens en geen IP-adressen in de database; wij zetten het bijhouden van logboeken uit. Na het activeren neemt de app voor die code nooit meer contact op. De server kan het plan dus ook nooit op slot zetten of wissen.</p>
-<p>De server draait bij Cloudflare, Inc. (verwerker). De database staat in de Europese Unie. Cloudflare ziet technisch gezien het IP-adres van de telefoon op het moment van activeren, omdat dat bij elke internetverbinding hoort; wij bewaren dat niet.</p>
+<p>De server onthoudt de code, dat nummer, de datum van de activatie en de einddatum die de telefoon heeft gekregen, en per code op hoeveel telefoons hij mag werken en tot wanneer hij geldig is. Meer niet. Er staan geen namen, geen plangegevens en geen IP-adressen in de database; wij zetten het bijhouden van logboeken uit.</p>
+<p>Vanaf versie 1.1 kijkt de app of een organisatie de code heeft verlengd. Dat gebeurt alleen als de begeleider het invullen van het plan opent en de code binnen een maand afloopt of al verlopen is. De app stuurt dan dezelfde twee dingen. Is de code verlengd, dan bewaart de app de nieuwe einddatum. Als de cliënt de app gebruikt, neemt de app nooit contact op. De server kan een code alleen verlengen en kan het plan nooit op slot zetten of wissen.</p>
+<p>De server draait bij Cloudflare, Inc. (verwerker). De database staat in de Europese Unie. Cloudflare ziet technisch gezien het IP-adres van de telefoon op het moment van activeren of verlengen, omdat dat bij elke internetverbinding hoort; wij bewaren dat niet.</p>
 <p>Waarom doen we dit? Zo tellen we op hoeveel telefoons een code wordt gebruikt, zodat een organisatie weet waarvoor zij betaalt. Grondslag: de uitvoering van de overeenkomst met de organisatie en ons belang om misbruik van codes tegen te gaan (AVG artikel 6, lid 1, onderdelen b en f). De gegevens bewaren wij zolang de code bestaat. Een organisatie die een telefoon wil vervangen, kan ons vragen een plek vrij te geven of bij te zetten.</p>
 
 <h2>Organisaties die codes kopen</h2>
